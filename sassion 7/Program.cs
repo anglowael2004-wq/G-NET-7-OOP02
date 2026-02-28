@@ -47,7 +47,28 @@
             //2_no, because TotalOrders is a static member and is shared among all instances of the Order class. It will keep track of the total number of orders created, regardless of how many Order objects are instantiated.
 
             #endregion
+            #region Q5
+            //cinema cinema = new Cinema();
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    Console.WriteLine("enter data for ticket {i+1}:");
+            //    Console.WriteLine("enter movie name:");
+            //    string movieName = Console.ReadLine();
+            //    Console.WriteLine("enter seat number:");
+            //    int seatNumber = int.Parse(Console.ReadLine());
+            //    Console.WriteLine(price:);
+            //    double price = double.Parse(Console.ReadLine());
+            //    Ticket t = new Ticket(movieName, price);
+                
+                
 
+
+
+            }
+
+
+
+            #endregion
         }
     }
 }
